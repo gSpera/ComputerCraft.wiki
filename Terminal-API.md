@@ -35,7 +35,7 @@ Ma come funziona??<br>
 1. Alla linea 1 Carichiamo l'API TerAPI<br>
 1. Poi decidiamo cosa dovrà fare ogni pulsante con delle funzioni.<br>
 1.Grazie alle API creiamo il nuovo Terminale con <nomeTerminale>=TerAPI.newTer<br>
-e gli diamo come argomenti:
+e gli diamo come argomenti:<br>
 1 Colore del Testo<br>
 2 Colore dello Sfondo<br>
 3 Un Array contenente tutte le Intestazioni<br>
