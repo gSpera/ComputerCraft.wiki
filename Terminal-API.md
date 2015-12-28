@@ -41,6 +41,10 @@ e gli diamo come argomenti:<br>
 3 Un Array contenente tutte le Intestazioni<br>
 4 I nomi del pulsanti<br>
 5 I nomi delle funzioni(nello stesso ordine dei pulsanti)<br>
-<br>
+###
 Ora carichiamo il Terminale tramite:<br>
-`TerAPI.loadTer(<nomeTerminale>)`
+`TerAPI.loadTer(<nomeTerminale>)`<br>
+###Nota Bene:<br>
+la funzione CHIUDI è preinstallata<br>
+e permette di chiudere il terminale<br>
+<br>
