@@ -4,7 +4,6 @@
 ###Come fare:<br>
 1. Scarichiamo le API eseguendo<br>
 `pastebin get L3PhrK4x TerAPI`<br>
-(Possiamo scaricarlo nella cartella "/rom/apis" per far caricare le API automaticamente)<br>
 1. Creiamo il file che usfruirà delle API:<br>
 `edit <nomeProgramma>`<br>
 e scriviamo:<br>
