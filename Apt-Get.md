@@ -21,7 +21,7 @@ quindi andrebbe inserito<br>
  <br>
 Le pagine repository devo essere costituite così<br>
 `
-RUNnome|abc123
+RUNnome|abc123 <br>
 ISTnome|abc123
 `<br>
 Come funzione:<br>
