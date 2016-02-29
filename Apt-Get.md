@@ -20,7 +20,7 @@ quindi andrebbe inserito<br>
 `apt-get repository add https://github.com/JackSpera/ComputerCraft`<br>
  <br>
 Le pagine repository devo essere costituite così<br>
-`RUNnome|abc123`
+`RUNnome|abc123`<br>
 `ISTnome|abc123`<br>
 Come funzione:<br>
 *Le prime tre lettere indicano la modalità:<br>
