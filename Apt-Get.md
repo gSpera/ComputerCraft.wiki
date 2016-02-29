@@ -10,7 +10,7 @@ le repository posso essere aggiunte tramite<br>
 oppure tramite repo invece di repository<br>
 `apt-get repo add <IndirizzoUrl>`<br>
 <br>
-si possono anche rimuvere le repository tramite<br>
+Si possono anche rimuvere le repository tramite<br>
 `apt-get repository remove <IndirizzoUrl>`<br>
 oppure tramite repo invece di repository<br>
 `apt-get repo add <IndirizzoUrl>`<br>
