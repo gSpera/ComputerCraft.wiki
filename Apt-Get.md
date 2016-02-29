@@ -23,6 +23,6 @@ Le pagine repository devo essere costituite così<br>
 `RUNnome|abc123`<br>
 `ISTnome|abc123`<br>
 Come funzione:<br>
-*Le prime tre lettere indicano la modalità:<br>
-**RUN indica che il file deve essere solamente eseguito ma non salvato(utile per installer)<br>
-**IST indica che il file deve essere salvato<br>
+Le prime tre lettere indicano la modalità:<br>
+* RUN indica che il file deve essere solamente eseguito ma non salvato(utile per installer)<br>
+* IST indica che il file deve essere salvato<br>
